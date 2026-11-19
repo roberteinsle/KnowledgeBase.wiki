@@ -2,6 +2,7 @@
 
 - [Knowledgebase](Home)
 - [Sign-in](Sign-in)
+- [Account](Account)
 - [Pages](Pages)
 - [Import and Export](Import-and-Export)
 - [Search](Search)

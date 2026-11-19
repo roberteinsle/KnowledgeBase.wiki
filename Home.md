@@ -5,6 +5,7 @@ Knowledgebase is a self-hosted knowledge base for teams: documentation organised
 ## For users
 
 - [Sign-in](Sign-in) – passkeys, e-mail sign-in links, authenticator app
+- [Account](Account) – profile picture, name, language
 - [Pages](Pages) – writing, page tree, drag & drop, table of contents, versions, labels, attachments, trash
 - [Import and Export](Import-and-Export) – Markdown files, ZIP archives (Obsidian, Notion), copy & paste, HTML, backups
 - [Search](Search)
